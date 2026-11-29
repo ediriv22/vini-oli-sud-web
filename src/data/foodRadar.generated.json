@@ -1,5 +1,45 @@
 [
   {
+    "id": "4c63b33a0806",
+    "category": "Business con Anima",
+    "title": "Ad Antimo Caputo il premio \"EY Shape The Future\"",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/ad-antimo-caputo-il-premio-ey-shape-the-future/305746/",
+    "note": "Un segnale di mercato per le eccellenze del Sud, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "b650532c4d28",
+    "category": "Calici di Magna Grecia",
+    "title": "Alla prima vendemmia i cinghiali gli mangiano l'uva. Oggi producono vino in un angolo dimenticato dell'Umbria",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/rubriche/storie/podere-lucagnolo-vino-calvi-umbria-niccolo-linda/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "4efb0c2acd45",
+    "category": "Radar del Sud",
+    "title": "I 10 food creator da seguire su Instagram se volete imparare davvero qualcosa di cucina",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-food-creator-instagram-cucina-da-seguire/",
+    "note": "Una segnalazione di cucina del Sud.",
+    "noteSource": "auto",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "3db1b8dd7584",
+    "category": "Oro Verde",
+    "title": "In Sardegna c'è un formaggio che si ricopre di argilla e si conserva fino a sei anni",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/rubriche/storie/axridda-formaggio-sardo-argilla-escalaplano-rino-farci/",
+    "note": "Un segnale dall'olio del Sud, focus Sardegna.",
+    "noteSource": "auto",
+    "date": "2026-11-28"
+  },
+  {
     "id": "19d046a19f1a",
     "category": "Calici di Magna Grecia",
     "title": "Anteprima Vitigno Italia a Napoli: 100 Best Italian Rosé porta in degustazione i vini della classifica 2026, con il Dandy sul podio",
@@ -258,45 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-11-18"
-  },
-  {
-    "id": "a5c7d01b57fd",
-    "category": "Radar del Sud",
-    "title": "A Palazzo Talia a Roma la cucina incontra il Mediterraneo",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/a-palazzo-talia-a-roma-la-cucina-incontra-il-mediterraneo/305127/",
-    "note": "Una segnalazione di cucina del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "1aa9a7d4f3a0",
-    "category": "Radar del Sud",
-    "title": "Il Giardino Segreto che è un elegante ristorante a Venezia",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/ristorante-da-lorenzo-giardino-segreto-venezia",
-    "note": "Una segnalazione di cucina del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "7b253622454c",
-    "category": "Radar del Sud",
-    "title": "Guida Michelin 2027. Tutti i ristoranti stellati di Napoli e della Campania",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/guida-michelin-tutte-le-stelle-della-campania/207656/",
-    "note": "Una segnalazione gastronomica del Sud, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "551e3b5cf966",
-    "category": "Radar del Sud",
-    "title": "POP a Palermo, pasta e pizzerie magnifiche in Sicilia: gare e premi",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/pop-a-palermo-migliori-pizzerie-e-pastifici-della-sicilia",
-    "note": "Una segnalazione di cucina, focus Sicilia.",
-    "noteSource": "auto",
-    "date": "2026-11-16"
   }
 ]
