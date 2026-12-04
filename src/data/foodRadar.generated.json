@@ -10,6 +10,26 @@
     "date": "2026-12-03"
   },
   {
+    "id": "24390114fca8",
+    "category": "Radar del Sud",
+    "title": "Panettone D'Artista 2026: chi sono i maestri pasticcieri protagonisti alla kermesse",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/panettone-dartista-i-maestri-pasticcieri-protagonisti-alla-kermesse/306132/",
+    "note": "Una segnalazione gastronomica del Sud, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "e284efc23964",
+    "category": "Calici di Magna Grecia",
+    "title": "Alla scoperta di chiostri, vini e vigneti: in Franciacorta nasce Cammini d'Abbazia",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/cammini-abbazia-franciacorta/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-03"
+  },
+  {
     "id": "30dd351ff68f",
     "category": "Calici di Magna Grecia",
     "title": "Venum 2022 Fiano di Avellino docg, Marianna Venuti",
@@ -278,25 +298,5 @@
     "note": "Una segnalazione gastronomica del Sud, focus Campania.",
     "noteSource": "auto",
     "date": "2026-11-25"
-  },
-  {
-    "id": "26e6f5ddb473",
-    "category": "Calici di Magna Grecia",
-    "title": "Vini Società Agricola Nativ",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/vini-societa-agricola-nativ/305440/",
-    "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "78c869af2c62",
-    "category": "Calici di Magna Grecia",
-    "title": "A Milano arrivano 130 cantine per una grande festa del vino: torna il Grand Tasting",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/attualita/evento-vino-milano-grand-tasting-guida-lombardia/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-24"
   }
 ]
