@@ -1,5 +1,25 @@
 [
   {
+    "id": "b45407ed6c2a",
+    "category": "Calici di Magna Grecia",
+    "title": "Invecchiato IGP | Alto Adige Lagrein Riserva Porfhir 2007, Cantina di Terlano",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/invecchiato-igp-alto-adige-lagrein-riserva-porfhir-2007-cantina-di-terlano/305909/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "881917fdd900",
+    "category": "Calici di Magna Grecia",
+    "title": "Vino e pizza: il sommelier in pizzeria 46 | Loris Spagnolo",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/vino-e-pizza-il-sommelier-in-pizzeria-46-loris-spagnolo/306295/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-05"
+  },
+  {
     "id": "66a6dbe7e423",
     "category": "Calici di Magna Grecia",
     "title": "Librandi, la Calabria del vino che si racconta con una famiglia. La degustazione da Retrobottega",
@@ -278,25 +298,5 @@
     "note": "Una segnalazione di cucina del Sud.",
     "noteSource": "auto",
     "date": "2026-11-26"
-  },
-  {
-    "id": "d93873e2d229",
-    "category": "Calici di Magna Grecia",
-    "title": "Chi stabilisce il prezzo del vino? Adesso i Consorzi possono orientare il mercato: \"Così si evitano speculazioni\"",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/prezzi-vino-uve-nuovo-decreto-consorzi/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "b7829e85b094",
-    "category": "Radar del Sud",
-    "title": "Il Cilento lontano dal mare dove nascono mozzarelle di bufala e fichi bianchi",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/attualita/cilento-mozzarella-bufala-fichi/",
-    "note": "Una segnalazione gastronomica del Sud, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-11-25"
   }
 ]
