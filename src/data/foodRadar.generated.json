@@ -20,6 +20,36 @@
     "date": "2026-12-05"
   },
   {
+    "id": "823790b3f422",
+    "category": "Calici di Magna Grecia",
+    "title": "Si rompe l'impianto di refrigerazione in piena vendemmia. Un'altra cantina corre in aiuto",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/ciro-cantine-caparra-siciliani-zito-vendemmia-solidarieta/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "605855ea71b5",
+    "category": "Oro Verde",
+    "title": "La Ricetta Tortino di patate agrumate con totani rossi di Praiano",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/la-ricetta-tortino-di-patate-agrumate-con-totani-rossi-di-praiano/306297/",
+    "note": "Un segnale dall'olio del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "43c0ab0e6e4d",
+    "category": "Calici di Magna Grecia",
+    "title": "Come sta cambiando il Brunello di Montalcino della cantina che ne ha fatto la storia",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/attualita/biondi-santi-brunello-montalcino-nuove-annate/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-05"
+  },
+  {
     "id": "66a6dbe7e423",
     "category": "Calici di Magna Grecia",
     "title": "Librandi, la Calabria del vino che si racconta con una famiglia. La degustazione da Retrobottega",
@@ -268,35 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-11-27"
-  },
-  {
-    "id": "cfdb15cbb7f7",
-    "category": "Radar del Sud",
-    "title": "Napoli 28 novembre, con Slow Food Napoli e Ristorante Al 53 si firma e si brinda al Reddito di Contadinanza",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/napoli-28-novembre-con-slow-food-napoli-e-ristorante-al-53-si-firma-e-si-brinda-al-reddito-di-contadinanza/305662/",
-    "note": "Una segnalazione di cucina, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "3dd51b9c42b0",
-    "category": "Radar del Sud",
-    "title": "Zero a Milano, com'è il ristorante giapponese con il nuovo chef",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/ristorante-giapponese-zero-milano",
-    "note": "Una segnalazione di cucina del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "7967fad6823f",
-    "category": "Radar del Sud",
-    "title": "Il ristorante Pulejo a Roma, stella Michelin che inventa benissimo",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/ristorante-pulejo-roma",
-    "note": "Una segnalazione di cucina del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-26"
   }
 ]
