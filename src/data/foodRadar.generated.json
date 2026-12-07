@@ -1,5 +1,55 @@
 [
   {
+    "id": "91acc9e81e56",
+    "category": "Calici di Magna Grecia",
+    "title": "Vini Tenuta Cobellis – Nuove annate",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/vini-tenuta-cobellis-nuove-annate/187773/",
+    "note": "Una voce dal mondo del vino, focus Basilicata.",
+    "noteSource": "auto",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "2f734a090807",
+    "category": "Calici di Magna Grecia",
+    "title": "\"Superate i complessi di inferiorità: per l'Italia è stato un errore sostituire i vitigni autoctoni con gli internazionali\". Parla Iano de Grazia",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/iano-de-grazia-futuro-vino-italiano/",
+    "note": "Una voce dal mondo del vino, focus Sicilia.",
+    "noteSource": "auto",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "38834076e186",
+    "category": "Oro Verde",
+    "title": "Cena all'osteria a Lucera per capire quando l'olio è buono",
+    "source": "Scatti di Gusto",
+    "url": "https://www.scattidigusto.it/modigliani-osteria-contemporanea-lucera",
+    "note": "Un segnale dall'olio del Sud, focus Puglia.",
+    "noteSource": "auto",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "ff78bedd7ff9",
+    "category": "Radar del Sud",
+    "title": "In Calabria ha aperto un ristorante dove si può mangiare direttamente in cucina con 80 euro",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/in-calabria-ha-aperto-un-ristorante-dove-si-puo-mangiare-direttamente-in-cucina-con-80-euro/",
+    "note": "Una segnalazione di cucina, focus Calabria.",
+    "noteSource": "auto",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "81a1017b91ae",
+    "category": "Radar del Sud",
+    "title": "Lo chef che va a pescare di notte in Laguna e guida uno dei migliori ristoranti di Venezia",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/ristoranti/glam-venezia-donato-ascani-ristorante-bartolini/",
+    "note": "Una segnalazione di cucina del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-06"
+  },
+  {
     "id": "b45407ed6c2a",
     "category": "Calici di Magna Grecia",
     "title": "Invecchiato IGP | Alto Adige Lagrein Riserva Porfhir 2007, Cantina di Terlano",
@@ -246,56 +296,6 @@
     "source": "Gambero Rosso",
     "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/doc-mamertino-nuovo-presidente-carmelo-grasso/",
     "note": "Una voce dal mondo del vino, focus Sicilia.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "3a8ead61241d",
-    "category": "Calici di Magna Grecia",
-    "title": "Vini Bianchi Fattoria La Rivolta",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/vini-fattoria-la-rivolta-2/209129/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "b8cf33f266a2",
-    "category": "Radar del Sud",
-    "title": "Pescheria, migliore ristorante di pesce a Salerno, fa bere benissimo",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/pescheria-ristorante-salerno-crescent",
-    "note": "Una segnalazione di cucina, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "3526e8a1c07c",
-    "category": "Radar del Sud",
-    "title": "Il ristorante e cocktail bar di Torino che fa cucina nikkei",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/azotea-ristorante-cocktail-bar-torino",
-    "note": "Una segnalazione di cucina del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "dfc1e3de34ef",
-    "category": "Calici di Magna Grecia",
-    "title": "La Dop economy supera i 21 miliardi di euro, ma frena il vino. La classifica delle denominazioni che valgono di più",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/dop-economy-2026-21-miliardi-euro-qualivita-ismea/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "660f179fe2c8",
-    "category": "Calici di Magna Grecia",
-    "title": "Blitz in una cantina di Lipari: sequestro da 10 milioni di euro per presunta frode nel settore del vino biologico",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/eolie-sequestro-cantina-biologica/",
-    "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-11-27"
   }
