@@ -1,11 +1,41 @@
 [
   {
+    "id": "93e6f485bb5b",
+    "category": "Calici di Magna Grecia",
+    "title": "Biancolella Kalimera 2021 Cenatiempo",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/biancolella-kalimera-2021-cenatiempo/306466/",
+    "note": "Una voce dal mondo del vino, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-08"
+  },
+  {
     "id": "91acc9e81e56",
     "category": "Calici di Magna Grecia",
     "title": "Vini Tenuta Cobellis – Nuove annate",
     "source": "Luciano Pignataro Wine Blog",
     "url": "https://www.lucianopignataro.it/a/vini-tenuta-cobellis-nuove-annate/187773/",
     "note": "Una voce dal mondo del vino, focus Basilicata.",
+    "noteSource": "auto",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "be3a06abae04",
+    "category": "Radar del Sud",
+    "title": "Procaccini, ristorante stellato a Milano: nuovo menù e prezzi",
+    "source": "Scatti di Gusto",
+    "url": "https://www.scattidigusto.it/ristorante-procaccini-milano",
+    "note": "Una segnalazione di cucina del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "614b3bb92c2a",
+    "category": "Calici di Magna Grecia",
+    "title": "In Franciacorta c'è una cantina che da oltre 20 anni offre opportunità di lavoro a persone con fragilità psichiche",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/cascina-clarabella-franciacorta-progetto-solidale-2027/",
+    "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-12-07"
   },
@@ -268,35 +298,5 @@
     "note": "Un segnale dall'olio del Sud, focus Sardegna.",
     "noteSource": "auto",
     "date": "2026-11-28"
-  },
-  {
-    "id": "19d046a19f1a",
-    "category": "Calici di Magna Grecia",
-    "title": "Anteprima Vitigno Italia a Napoli: 100 Best Italian Rosé porta in degustazione i vini della classifica 2026, con il Dandy sul podio",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/anteprima-vitigno-italia-a-napoli-100-best-italian-rose-porta-in-degustazione-i-vini-della-classifica-2026-con-il-dandy-sul-podio/305556/",
-    "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "97e4afed9b69",
-    "category": "Calici di Magna Grecia",
-    "title": "La Sardegna di Vinodabere – Alla scoperta del \"piccolo continente\" sardo: 30 cantine e oltre 150 etichette protagoniste a Roma il 12 e 13 dicembre con Vinodabere",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/la-sardegna-di-vinodabere-alla-scoperta-del-piccolo-continente-sardo-30-cantine-e-oltre-150-etichette-protagoniste-a-roma-il-12-e-13-dicembre-con-vinodabere/305664/",
-    "note": "Una voce dal mondo del vino, focus Sardegna.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "1e5df1f35b4d",
-    "category": "Calici di Magna Grecia",
-    "title": "Carmelo Grasso alla guida del Mamertino: la scommessa sul Nocera per rilanciare una delle più piccole Doc italiane",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/doc-mamertino-nuovo-presidente-carmelo-grasso/",
-    "note": "Una voce dal mondo del vino, focus Sicilia.",
-    "noteSource": "auto",
-    "date": "2026-11-27"
   }
 ]
