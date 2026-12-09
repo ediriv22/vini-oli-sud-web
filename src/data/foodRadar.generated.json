@@ -10,6 +10,36 @@
     "date": "2026-12-08"
   },
   {
+    "id": "71d16b5f655f",
+    "category": "Calici di Magna Grecia",
+    "title": "Nasce da un'uva che produce pochissimi acini. È il miglior vino da meditazione dell'anno",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/miglior-vino-dolce-2027-collio-picolit-pighin/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "08b95148f9d6",
+    "category": "Radar del Sud",
+    "title": "Pizza della settimana: Scarola arrosto, acciuga e mandarino, di Napoli Sta' Ca' e Vernaccia di San Gimignano",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/pizza-della-settimana-scarola-arrosto-acciuga-e-mandarino-di-napoli-sta-ca-e-vernaccia-di-san-gimignano/306471/",
+    "note": "Una segnalazione di cucina, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "e24a8278c967",
+    "category": "Radar del Sud",
+    "title": "Lo chef di MasterChef Jeremy Chan: \"Se ci fosse la possibilità, aprirei un ristorante in Italia\"",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/rubriche/interviste/jeremy-chan-ikoyi-intervista-italia/",
+    "note": "Una segnalazione di cucina del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-08"
+  },
+  {
     "id": "91acc9e81e56",
     "category": "Calici di Magna Grecia",
     "title": "Vini Tenuta Cobellis – Nuove annate",
@@ -268,35 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-11-29"
-  },
-  {
-    "id": "b650532c4d28",
-    "category": "Calici di Magna Grecia",
-    "title": "Alla prima vendemmia i cinghiali gli mangiano l'uva. Oggi producono vino in un angolo dimenticato dell'Umbria",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/rubriche/storie/podere-lucagnolo-vino-calvi-umbria-niccolo-linda/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "4efb0c2acd45",
-    "category": "Radar del Sud",
-    "title": "I 10 food creator da seguire su Instagram se volete imparare davvero qualcosa di cucina",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-food-creator-instagram-cucina-da-seguire/",
-    "note": "Una segnalazione di cucina del Sud.",
-    "noteSource": "auto",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "3db1b8dd7584",
-    "category": "Oro Verde",
-    "title": "In Sardegna c'è un formaggio che si ricopre di argilla e si conserva fino a sei anni",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/rubriche/storie/axridda-formaggio-sardo-argilla-escalaplano-rino-farci/",
-    "note": "Un segnale dall'olio del Sud, focus Sardegna.",
-    "noteSource": "auto",
-    "date": "2026-11-28"
   }
 ]
