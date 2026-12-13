@@ -1,5 +1,35 @@
 [
   {
+    "id": "bfaf2372ee31",
+    "category": "Calici di Magna Grecia",
+    "title": "MenoDodici IGP. Coda di Volpe 2024 Irpinia doc, Antica Hirpinia",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/menododici-igp-coda-di-volpe-2024-irpinia-doc-antica-hirpinia/306501/",
+    "note": "Una voce dal mondo del vino, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "95bf2d243b32",
+    "category": "Radar del Sud",
+    "title": "Natale 2026: le 20 pizzerie da non perdere in Puglia durante le festività",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/natale-2026-le-20-pizzerie-da-non-perdere-in-puglia-durante-le-festivita/306609/",
+    "note": "Una segnalazione gastronomica del Sud, focus Puglia.",
+    "noteSource": "auto",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "b6cc455a7200",
+    "category": "Calici di Magna Grecia",
+    "title": "Wine gamification: c'è un nuovo luogo di incontro per gli appassionati di vino. E non è in cantina",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/wine-gamification-indo-vino/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-12"
+  },
+  {
     "id": "94affa4f5ab3",
     "category": "Calici di Magna Grecia",
     "title": "Più Alto Fiano di Avellino Riserva 2021 I Satoli",
@@ -268,35 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-12-02"
-  },
-  {
-    "id": "8bcda955dad7",
-    "category": "Calici di Magna Grecia",
-    "title": "Nasce il Gruppo Cantine Friulane: un gigante da 3.500 ettari di vigne che vale il 20% della produzione regionale",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/nascita-gruppo-cantine-friulane/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "aeda24bb223a",
-    "category": "Calici di Magna Grecia",
-    "title": "Sambuca di Sicilia, dove il tempo ha il passo di una lumaca. I vini di Cantina Cellaro",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/sambuca-di-sicilia-dove-il-tempo-ha-il-passo-di-una-lumaca-i-vini-di-cantina-cellaro/305785/",
-    "note": "Una voce dal mondo del vino, focus Sicilia.",
-    "noteSource": "auto",
-    "date": "2026-12-01"
-  },
-  {
-    "id": "109975f9bd18",
-    "category": "Calici di Magna Grecia",
-    "title": "A Stoccolma c'è un ristorante italiano del 1978 che insegna agli svedesi a rispettare l'olio extravergine",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/ristoranti/a-stoccolma-ce-un-ristorante-italiano-del-1978-che-insegna-agli-svedesi-a-rispettare-lolio-extravergine/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-01"
   }
 ]
