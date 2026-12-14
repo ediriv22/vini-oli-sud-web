@@ -10,6 +10,36 @@
     "date": "2026-12-13"
   },
   {
+    "id": "9d91ce726ab0",
+    "category": "Radar del Sud",
+    "title": "Ischia incontra Sicilia, Pozzuoli e Giappone: lo stellato Palamaro al Whitechillout Lungomare da Nicola",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/ischia-incontra-sicilia-pozzuoli-e-giappone-lo-stellato-palamaro-al-whitechillout-lungomare-da-nicola/306696/",
+    "note": "Una segnalazione di cucina, focus Sicilia.",
+    "noteSource": "auto",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "c3b2856bdbc6",
+    "category": "Radar del Sud",
+    "title": "Due fratelli tornano in un paese della Basilicata per fare alta cucina con meno di 40 euro",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/ristoranti/res-lab-montescaglioso-fratelli-leone-ristorante-basilicata/",
+    "note": "Una segnalazione di cucina, focus Basilicata.",
+    "noteSource": "auto",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "05c1b1e1e278",
+    "category": "Calici di Magna Grecia",
+    "title": "Dieci ottimi vini rossi italiani da regalare a Natale spendendo meno di 30 euro",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-vini-rossi-natale-2026-regali-sotto-30-euro/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-13"
+  },
+  {
     "id": "95bf2d243b32",
     "category": "Radar del Sud",
     "title": "Natale 2026: le 20 pizzerie da non perdere in Puglia durante le festività",
@@ -268,35 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-12-03"
-  },
-  {
-    "id": "30dd351ff68f",
-    "category": "Calici di Magna Grecia",
-    "title": "Venum 2022 Fiano di Avellino docg, Marianna Venuti",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/venum-2022-fiano-di-avellino-docg-marianna-venuti/305942/",
-    "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "4bf121038602",
-    "category": "Business con Anima",
-    "title": "Valpolicella e parmigiano reggiano, l'alleanza del gusto",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/valpolicella-e-parmigiano-reggiano-lalleanza-del-gusto/305990/",
-    "note": "Un segnale di mercato per le eccellenze del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "d66cbaf82324",
-    "category": "Calici di Magna Grecia",
-    "title": "Lollobrigida vuole fare il bis Unesco: \"Italia pronta a guidare la candidatura della vite e del vino\"",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/lollobrigida-annuncio-candidatura-unesco-vite-vino/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-02"
   }
 ]
