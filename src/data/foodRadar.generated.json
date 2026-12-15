@@ -1,5 +1,45 @@
 [
   {
+    "id": "3ace7a793ff7",
+    "category": "Calici di Magna Grecia",
+    "title": "Consorzio Barbera d'Asti e Vini del Monferrato | Barbera d'Asti Docg Superiore",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/consorzio-barbera-dasti-e-vini-del-monferrato-barbera-dasti-docg-superiore/306746/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "3fb701f7c2c5",
+    "category": "Calici di Magna Grecia",
+    "title": "Premiati gli Ambasciatori di Taurasi e del Taurasi",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/premiati-gli-ambasciatori-di-taurasi-e-del-taurasi/306816/",
+    "note": "Una voce dal mondo del vino, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "4df82dfab051",
+    "category": "Calici di Magna Grecia",
+    "title": "Storia di una generazione di viticoltori perduta e di una ritrovata. Ora il vino del Lazio vuole recuperare il ritardo",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/viticoltura-lazio-bellone/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "fc7cba0f13f3",
+    "category": "Calici di Magna Grecia",
+    "title": "Nelle Langhe c'è un enologo partito da zero, senza vigne né cantina, che oggi firma un Barolo da Tre Bicchieri",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/barolo-segni-di-langa-tre-bicchieri-2027/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-14"
+  },
+  {
     "id": "bfaf2372ee31",
     "category": "Calici di Magna Grecia",
     "title": "MenoDodici IGP. Coda di Volpe 2024 Irpinia doc, Antica Hirpinia",
@@ -258,45 +298,5 @@
     "note": "Un segnale dall'olio del Sud.",
     "noteSource": "auto",
     "date": "2026-12-05"
-  },
-  {
-    "id": "43c0ab0e6e4d",
-    "category": "Calici di Magna Grecia",
-    "title": "Come sta cambiando il Brunello di Montalcino della cantina che ne ha fatto la storia",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/attualita/biondi-santi-brunello-montalcino-nuove-annate/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "66a6dbe7e423",
-    "category": "Calici di Magna Grecia",
-    "title": "Librandi, la Calabria del vino che si racconta con una famiglia. La degustazione da Retrobottega",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/librandi-la-calabria-del-vino-che-si-racconta-con-una-famiglia-la-degustazione-da-retrobottega/306063/",
-    "note": "Una voce dal mondo del vino, focus Calabria.",
-    "noteSource": "auto",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "24390114fca8",
-    "category": "Radar del Sud",
-    "title": "Panettone D'Artista 2026: chi sono i maestri pasticcieri protagonisti alla kermesse",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/panettone-dartista-i-maestri-pasticcieri-protagonisti-alla-kermesse/306132/",
-    "note": "Una segnalazione gastronomica del Sud, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "e284efc23964",
-    "category": "Calici di Magna Grecia",
-    "title": "Alla scoperta di chiostri, vini e vigneti: in Franciacorta nasce Cammini d'Abbazia",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/cammini-abbazia-franciacorta/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-03"
   }
 ]
