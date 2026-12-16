@@ -1,5 +1,15 @@
 [
   {
+    "id": "5a084917aa61",
+    "category": "Calici di Magna Grecia",
+    "title": "Cammini d'Abbazia, il vino come filo conduttore tra storia, paesaggio e turismo lento",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/cammini-dabbazia-il-vino-come-filo-conduttore-tra-storia-paesaggio-e-turismo-lento/306879/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-16"
+  },
+  {
     "id": "3ace7a793ff7",
     "category": "Calici di Magna Grecia",
     "title": "Consorzio Barbera d'Asti e Vini del Monferrato | Barbera d'Asti Docg Superiore",
@@ -26,6 +36,16 @@
     "source": "Gambero Rosso",
     "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/viticoltura-lazio-bellone/",
     "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "44fa78ce5d05",
+    "category": "Calici di Magna Grecia",
+    "title": "In Sicilia c'è un Moscato quasi scomparso che oggi dà uno dei migliori vini dolci sotto i 20 euro",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/moscato-passito-solacium-miglior-vino-dolce-sotto-20-euro/",
+    "note": "Una voce dal mondo del vino, focus Sicilia.",
     "noteSource": "auto",
     "date": "2026-12-15"
   },
@@ -276,26 +296,6 @@
     "source": "Luciano Pignataro Wine Blog",
     "url": "https://www.lucianopignataro.it/a/vino-e-pizza-il-sommelier-in-pizzeria-46-loris-spagnolo/306295/",
     "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "823790b3f422",
-    "category": "Calici di Magna Grecia",
-    "title": "Si rompe l'impianto di refrigerazione in piena vendemmia. Un'altra cantina corre in aiuto",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/ciro-cantine-caparra-siciliani-zito-vendemmia-solidarieta/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "605855ea71b5",
-    "category": "Oro Verde",
-    "title": "La Ricetta Tortino di patate agrumate con totani rossi di Praiano",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/la-ricetta-tortino-di-patate-agrumate-con-totani-rossi-di-praiano/306297/",
-    "note": "Un segnale dall'olio del Sud.",
     "noteSource": "auto",
     "date": "2026-12-05"
   }
