@@ -10,6 +10,26 @@
     "date": "2026-12-16"
   },
   {
+    "id": "718be564e133",
+    "category": "Radar del Sud",
+    "title": "Brace e Cucina danno nuova Gioia a Salerno con Annapia Daniele",
+    "source": "Scatti di Gusto",
+    "url": "https://www.scattidigusto.it/ristorante-gioia-brace-e-cucina-salerno-menu-prezzi",
+    "note": "Una segnalazione di cucina, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "3136e64db368",
+    "category": "Calici di Magna Grecia",
+    "title": "Giacenze di vino sopra i 30 milioni di ettolitri. Federdoc: \"Serve segnale forte: fermiamo i nuovi vigneti\"",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/giacenze-vino-novembre-2026-appello-federdoc/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-16"
+  },
+  {
     "id": "3ace7a793ff7",
     "category": "Calici di Magna Grecia",
     "title": "Consorzio Barbera d'Asti e Vini del Monferrato | Barbera d'Asti Docg Superiore",
@@ -278,25 +298,5 @@
     "note": "Una segnalazione di cucina del Sud.",
     "noteSource": "auto",
     "date": "2026-12-06"
-  },
-  {
-    "id": "b45407ed6c2a",
-    "category": "Calici di Magna Grecia",
-    "title": "Invecchiato IGP | Alto Adige Lagrein Riserva Porfhir 2007, Cantina di Terlano",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/invecchiato-igp-alto-adige-lagrein-riserva-porfhir-2007-cantina-di-terlano/305909/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "881917fdd900",
-    "category": "Calici di Magna Grecia",
-    "title": "Vino e pizza: il sommelier in pizzeria 46 | Loris Spagnolo",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/vino-e-pizza-il-sommelier-in-pizzeria-46-loris-spagnolo/306295/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-05"
   }
 ]
