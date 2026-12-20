@@ -1,5 +1,25 @@
 [
   {
+    "id": "8dcf4c2d1f86",
+    "category": "Calici di Magna Grecia",
+    "title": "MenoDodici | Argo Toscana Igt 2024 Frascole",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/menododici-argo-toscana-igt-2024-frascole/306887/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "5ceb54ae697f",
+    "category": "Radar del Sud",
+    "title": "20 anni di Condotta Slow Food al ristorante Oasis Antichi Sapori",
+    "source": "Scatti di Gusto",
+    "url": "https://www.scattidigusto.it/20-anni-di-condotta-slow-food-al-ristorante-oasis-antichi-sapori",
+    "note": "Una segnalazione di cucina, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-19"
+  },
+  {
     "id": "cd2cef06d8c6",
     "category": "Calici di Magna Grecia",
     "title": "Praesentia Diffusa ai Campi Flegrei: sabato 19 dicembre, una giornata a tavola tra gusto, mito e storia",
@@ -278,25 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-12-07"
-  },
-  {
-    "id": "2f734a090807",
-    "category": "Calici di Magna Grecia",
-    "title": "\"Superate i complessi di inferiorità: per l'Italia è stato un errore sostituire i vitigni autoctoni con gli internazionali\". Parla Iano de Grazia",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/iano-de-grazia-futuro-vino-italiano/",
-    "note": "Una voce dal mondo del vino, focus Sicilia.",
-    "noteSource": "auto",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "38834076e186",
-    "category": "Oro Verde",
-    "title": "Cena all'osteria a Lucera per capire quando l'olio è buono",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/modigliani-osteria-contemporanea-lucera",
-    "note": "Un segnale dall'olio del Sud, focus Puglia.",
-    "noteSource": "auto",
-    "date": "2026-12-06"
   }
 ]
