@@ -1,5 +1,15 @@
 [
   {
+    "id": "b60c789739a4",
+    "category": "Radar del Sud",
+    "title": "Valle D'Aosta, Napoli incontra Cogne",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/valle-daosta-napoli-incontra-cogne/307155/",
+    "note": "Una segnalazione di cucina, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-22"
+  },
+  {
     "id": "df188ea27aaa",
     "category": "Calici di Magna Grecia",
     "title": "Sorrentino Vini, otto vendemmie e una storia d'amore. Il Caprettone e la cultura della longevità",
@@ -16,6 +26,16 @@
     "source": "Luciano Pignataro Wine Blog",
     "url": "https://www.lucianopignataro.it/a/chambave-muscat-valle-daoste-doc-2025-la-crotta/307090/",
     "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "ebb21f5b6aa7",
+    "category": "Business con Anima",
+    "title": "Da Grana e Parmigiano a Montepulciano e Aglianico: il piano Usa per usurpare le Dop italiane sui mercati esteri",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/attualita/farm-bill-stati-uniti-rischio-dop-italiane-parmigiano-grana/",
+    "note": "Un segnale di mercato per le eccellenze del Sud.",
     "noteSource": "auto",
     "date": "2026-12-21"
   },
@@ -276,26 +296,6 @@
     "source": "Luciano Pignataro Wine Blog",
     "url": "https://www.lucianopignataro.it/a/biancolella-kalimera-2021-cenatiempo/306466/",
     "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "71d16b5f655f",
-    "category": "Calici di Magna Grecia",
-    "title": "Nasce da un'uva che produce pochissimi acini. È il miglior vino da meditazione dell'anno",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/miglior-vino-dolce-2027-collio-picolit-pighin/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "08b95148f9d6",
-    "category": "Radar del Sud",
-    "title": "Pizza della settimana: Scarola arrosto, acciuga e mandarino, di Napoli Sta' Ca' e Vernaccia di San Gimignano",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/pizza-della-settimana-scarola-arrosto-acciuga-e-mandarino-di-napoli-sta-ca-e-vernaccia-di-san-gimignano/306471/",
-    "note": "Una segnalazione di cucina, focus Campania.",
     "noteSource": "auto",
     "date": "2026-12-08"
   }
