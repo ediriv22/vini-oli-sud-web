@@ -1,5 +1,45 @@
 [
   {
+    "id": "ed4feb5c804c",
+    "category": "Calici di Magna Grecia",
+    "title": "Invecchiato IGP | Pentro Doc 2007 – Az. Agr. San Nazzaro Valerio Vini",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/invecchiato-igp-pentro-doc-2007-az-agr-san-nazaro-valerio-vini/307152/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "f11ce8e9a6d4",
+    "category": "Calici di Magna Grecia",
+    "title": "Alessandra Fiano di Avellino Riserva Docg 2015 – Di Meo",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/alessandra-fiano-di-avellino-riserva-docg-2015-di-meo/307421/",
+    "note": "Una voce dal mondo del vino, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "32c96b2c80d2",
+    "category": "Calici di Magna Grecia",
+    "title": "Barolo 2020 docg, Giovanni Rosso",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/barolo-2020-docg-giovanni-rosso/307433/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "05fea42c8f18",
+    "category": "Radar del Sud",
+    "title": "Il Natale cambia bicchiere, l'aperitivo tra nuovi rituali e convivialità",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/il-natale-cambia-bicchiere-laperitivo-tra-nuovi-rituali-e-convivialita/306173/",
+    "note": "Una segnalazione di cucina, focus Puglia.",
+    "noteSource": "auto",
+    "date": "2026-12-25"
+  },
+  {
     "id": "7f9af3c3048b",
     "category": "Calici di Magna Grecia",
     "title": "Campania da bere. 48 vini da comprare subito nel 2027",
@@ -258,45 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-12-13"
-  },
-  {
-    "id": "95bf2d243b32",
-    "category": "Radar del Sud",
-    "title": "Natale 2026: le 20 pizzerie da non perdere in Puglia durante le festività",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/natale-2026-le-20-pizzerie-da-non-perdere-in-puglia-durante-le-festivita/306609/",
-    "note": "Una segnalazione gastronomica del Sud, focus Puglia.",
-    "noteSource": "auto",
-    "date": "2026-12-12"
-  },
-  {
-    "id": "b6cc455a7200",
-    "category": "Calici di Magna Grecia",
-    "title": "Wine gamification: c'è un nuovo luogo di incontro per gli appassionati di vino. E non è in cantina",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/wine-gamification-indo-vino/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-12"
-  },
-  {
-    "id": "94affa4f5ab3",
-    "category": "Calici di Magna Grecia",
-    "title": "Più Alto Fiano di Avellino Riserva 2021 I Satoli",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/piu-alto-fiano-di-avellino-riserva-2021-i-satoli/306537/",
-    "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "bc89ad08e53a",
-    "category": "Business con Anima",
-    "title": "A Gragnano il successo de \"Il Forno e la Vigna\": sinergia territoriale, tutela ambientale e valorizzazione delle eccellenze locali",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/a-gragnano-il-successo-de-il-forno-e-la-vigna-sinergia-territoriale-tutela-ambientale-e-valorizzazione-delle-eccellenze-locali/306590/",
-    "note": "Un segnale di mercato per le eccellenze del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-11"
   }
 ]
