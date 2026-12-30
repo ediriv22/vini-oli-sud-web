@@ -1,5 +1,45 @@
 [
   {
+    "id": "f56f7099ba41",
+    "category": "Calici di Magna Grecia",
+    "title": "Maìa Vermentino di Gallura Superiore Docg 2023 Siddùra",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/maia-vermentino-di-gallura-superiore-docg-2023-siddura/307545/",
+    "note": "Una voce dal mondo del vino, focus Sardegna.",
+    "noteSource": "auto",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "8c7d89eb32f4",
+    "category": "Calici di Magna Grecia",
+    "title": "Pompeii Pomerio Pompeiano Bianco 2025 – Bosco de' Medici",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/pompeii-pomerio-pompeiano-bianco-2025-bosco-de-medici/307565/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "655f5eaff41a",
+    "category": "Radar del Sud",
+    "title": "Rivisitazione del Coniglio all'Ischitana: la ricetta di Elpidio Di Serio",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/rivisitazione-del-coniglio-allischitana-la-ricetta-di-elpidio-di-serio/305677/",
+    "note": "Una segnalazione di cucina del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "35f9d67706d4",
+    "category": "Radar del Sud",
+    "title": "Capodanno 2027: menù e prezzi di 42 ristoranti da Nord a Sud",
+    "source": "Scatti di Gusto",
+    "url": "https://www.scattidigusto.it/menu-prezzi-capodanno-2027-ristoranti-italia",
+    "note": "Una segnalazione di cucina, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-29"
+  },
+  {
     "id": "6e2233d4587f",
     "category": "Calici di Magna Grecia",
     "title": "Conoscere i vini Piwi direttamente in cantina: a Le Carline una degustazione fuori dagli schemi",
@@ -258,45 +298,5 @@
     "note": "Una voce dal mondo del vino, focus Campania.",
     "noteSource": "auto",
     "date": "2026-12-15"
-  },
-  {
-    "id": "4df82dfab051",
-    "category": "Calici di Magna Grecia",
-    "title": "Storia di una generazione di viticoltori perduta e di una ritrovata. Ora il vino del Lazio vuole recuperare il ritardo",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/viticoltura-lazio-bellone/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "44fa78ce5d05",
-    "category": "Calici di Magna Grecia",
-    "title": "In Sicilia c'è un Moscato quasi scomparso che oggi dà uno dei migliori vini dolci sotto i 20 euro",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/moscato-passito-solacium-miglior-vino-dolce-sotto-20-euro/",
-    "note": "Una voce dal mondo del vino, focus Sicilia.",
-    "noteSource": "auto",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "fc7cba0f13f3",
-    "category": "Calici di Magna Grecia",
-    "title": "Nelle Langhe c'è un enologo partito da zero, senza vigne né cantina, che oggi firma un Barolo da Tre Bicchieri",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/barolo-segni-di-langa-tre-bicchieri-2027/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-14"
-  },
-  {
-    "id": "bfaf2372ee31",
-    "category": "Calici di Magna Grecia",
-    "title": "MenoDodici IGP. Coda di Volpe 2024 Irpinia doc, Antica Hirpinia",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/menododici-igp-coda-di-volpe-2024-irpinia-doc-antica-hirpinia/306501/",
-    "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-13"
   }
 ]
