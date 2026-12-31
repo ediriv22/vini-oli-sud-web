@@ -1,5 +1,25 @@
 [
   {
+    "id": "daedbb46e2f6",
+    "category": "Calici di Magna Grecia",
+    "title": "L'Autentica Basilicata Bianco Igt 2023 Cantine del Notaio",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/lautentica-basilicata-bianco-igt-2023-cantine-del-notaio/307582/",
+    "note": "Una voce dal mondo del vino, focus Basilicata.",
+    "noteSource": "auto",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "ed6d90231e79",
+    "category": "Calici di Magna Grecia",
+    "title": "Serata al Ristorante La Chioccia d'Oro con i vini di San Salvatore",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/serata-al-ristorante-la-chioccia-doro-con-i-vini-di-san-salvatore/307607/",
+    "note": "Una voce dal mondo del vino, focus Basilicata.",
+    "noteSource": "auto",
+    "date": "2026-12-31"
+  },
+  {
     "id": "f56f7099ba41",
     "category": "Calici di Magna Grecia",
     "title": "Maìa Vermentino di Gallura Superiore Docg 2023 Siddùra",
@@ -16,6 +36,26 @@
     "source": "Luciano Pignataro Wine Blog",
     "url": "https://www.lucianopignataro.it/a/pompeii-pomerio-pompeiano-bianco-2025-bosco-de-medici/307565/",
     "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "fe8977634725",
+    "category": "Business con Anima",
+    "title": "Pizzeria La Notizia 94 a Napoli: la 'mpustarella è antidoto gourmet",
+    "source": "Scatti di Gusto",
+    "url": "https://www.scattidigusto.it/pizzeria-la-notizia-94-napoli",
+    "note": "Un segnale di mercato per le eccellenze del Sud, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "a29bacffa63d",
+    "category": "Radar del Sud",
+    "title": "Nove trulli tra le campagne del Salento e un ristorante che cucina ciò che coltiva",
+    "source": "Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/ristoranti/erminia-cucina-agricola-alliste-salento/",
+    "note": "Una segnalazione di cucina, focus Puglia.",
     "noteSource": "auto",
     "date": "2026-12-30"
   },
@@ -258,45 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-12-16"
-  },
-  {
-    "id": "718be564e133",
-    "category": "Radar del Sud",
-    "title": "Brace e Cucina danno nuova Gioia a Salerno con Annapia Daniele",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/ristorante-gioia-brace-e-cucina-salerno-menu-prezzi",
-    "note": "Una segnalazione di cucina, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "3136e64db368",
-    "category": "Calici di Magna Grecia",
-    "title": "Giacenze di vino sopra i 30 milioni di ettolitri. Federdoc: \"Serve segnale forte: fermiamo i nuovi vigneti\"",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/giacenze-vino-novembre-2026-appello-federdoc/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "3ace7a793ff7",
-    "category": "Calici di Magna Grecia",
-    "title": "Consorzio Barbera d'Asti e Vini del Monferrato | Barbera d'Asti Docg Superiore",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/consorzio-barbera-dasti-e-vini-del-monferrato-barbera-dasti-docg-superiore/306746/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "3fb701f7c2c5",
-    "category": "Calici di Magna Grecia",
-    "title": "Premiati gli Ambasciatori di Taurasi e del Taurasi",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/premiati-gli-ambasciatori-di-taurasi-e-del-taurasi/306816/",
-    "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-15"
   }
 ]
