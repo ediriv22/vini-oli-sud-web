@@ -1,5 +1,15 @@
 [
   {
+    "id": "728b6b5f420a",
+    "category": "Calici di Magna Grecia",
+    "title": "VINerdì | Gennaro Papa – Falerno del Massico DOP Conclave 2024",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/gennaro-papa-falerno-del-massico-dop-conclave-2024/307515/",
+    "note": "Una voce dal mondo del vino del Sud.",
+    "noteSource": "auto",
+    "date": "2027-01-01"
+  },
+  {
     "id": "daedbb46e2f6",
     "category": "Calici di Magna Grecia",
     "title": "L'Autentica Basilicata Bianco Igt 2023 Cantine del Notaio",
@@ -16,6 +26,36 @@
     "source": "Luciano Pignataro Wine Blog",
     "url": "https://www.lucianopignataro.it/a/serata-al-ristorante-la-chioccia-doro-con-i-vini-di-san-salvatore/307607/",
     "note": "Una voce dal mondo del vino, focus Basilicata.",
+    "noteSource": "auto",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "25610246c970",
+    "category": "Radar del Sud",
+    "title": "La fame intellettuale di Massimo Bottura. Il menu Ho fame! Ho fame! (winter ed.) all'osteria Francescana",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/menu-massimo-bottura-osteria-francescana-modena/235357/",
+    "note": "Una segnalazione di cucina del Sud.",
+    "noteSource": "auto",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "0a749934c697",
+    "category": "Radar del Sud",
+    "title": "Gioia Brace e Cucina a Salerno: la nostra recensione tra tagli alla brace, forno Josper e vista su Piazza Flavio Gioia",
+    "source": "Luciano Pignataro Wine Blog",
+    "url": "https://www.lucianopignataro.it/a/gioia-brace-cucina-salerno-ristorante-carne/231322/",
+    "note": "Una segnalazione di cucina, focus Campania.",
+    "noteSource": "auto",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "d141a2597e9f",
+    "category": "Calici di Magna Grecia",
+    "title": "Il bistrot a Cagliari che sembra di Parigi e fa spendere poco",
+    "source": "Scatti di Gusto",
+    "url": "https://www.scattidigusto.it/sabores-vino-e-cucina-cagliari",
+    "note": "Una voce dal mondo del vino, focus Sardegna.",
     "noteSource": "auto",
     "date": "2026-12-31"
   },
@@ -258,45 +298,5 @@
     "note": "Una voce dal mondo del vino del Sud.",
     "noteSource": "auto",
     "date": "2026-12-20"
-  },
-  {
-    "id": "5ceb54ae697f",
-    "category": "Radar del Sud",
-    "title": "20 anni di Condotta Slow Food al ristorante Oasis Antichi Sapori",
-    "source": "Scatti di Gusto",
-    "url": "https://www.scattidigusto.it/20-anni-di-condotta-slow-food-al-ristorante-oasis-antichi-sapori",
-    "note": "Una segnalazione di cucina, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "cd2cef06d8c6",
-    "category": "Calici di Magna Grecia",
-    "title": "Praesentia Diffusa ai Campi Flegrei: sabato 19 dicembre, una giornata a tavola tra gusto, mito e storia",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/praesentia-diffusa-ai-campi-flegrei-sabato-19-dicembre-una-giornata-a-tavola-tra-gusto-mito-e-storia/306968/",
-    "note": "Una voce dal mondo del vino, focus Campania.",
-    "noteSource": "auto",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "676e2707ae98",
-    "category": "Radar del Sud",
-    "title": "Chiara Pavan e Francesco Brutto lasciano Venissa. L'annuncio con dieci mesi di anticipo",
-    "source": "Gambero Rosso",
-    "url": "https://www.gamberorosso.it/notizie/attualita/chiara-pavan-francesco-brutto-addio-venissa-2027/",
-    "note": "Una segnalazione di cucina del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "5a084917aa61",
-    "category": "Calici di Magna Grecia",
-    "title": "Cammini d'Abbazia, il vino come filo conduttore tra storia, paesaggio e turismo lento",
-    "source": "Luciano Pignataro Wine Blog",
-    "url": "https://www.lucianopignataro.it/a/cammini-dabbazia-il-vino-come-filo-conduttore-tra-storia-paesaggio-e-turismo-lento/306879/",
-    "note": "Una voce dal mondo del vino del Sud.",
-    "noteSource": "auto",
-    "date": "2026-12-16"
   }
 ]
